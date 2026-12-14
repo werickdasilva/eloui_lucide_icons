@@ -1,0 +1,11 @@
+[package]
+name = "eloui_lucide_icons"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eloui_icon = {git = "https://github.com/werickdasilva/eloui.git", branch = "feat/icon"}
+lucide-static-svg = "1.91.0"
+
+[dev-dependencies]
+xilem = "0.5.0"
